@@ -1,4 +1,8 @@
 :root {
+  --color-crema: #F3EBDD;
+  --color-cafe: #654735;
+  --color-cafe-leche: #B99A7A;
+  --color-terracota: #A63D35;
   --text: #6b6375;
   --text-h: #08060d;
   --bg: #fff;
@@ -51,6 +55,8 @@
 }
 
 body {
+  background-color: var(--color-crema);
+  color: var(--color-cafe);
   margin: 0;
 }
 
