@@ -5,8 +5,8 @@ import logo from '../assets/cafelogo-bw.png'
 <template>
   <nav class="navbar navbar-expand-lg bg-cafe fixed-top">
     <div class="container">
-        <a class="navbar-brand text-white" href="#inicio">
-            <img :src="logo" alt="Logo de Cortadito" class="img-fluid" style="width: 40px;" />
+        <a class="navbar-brand text-white d-flex align-items-center gap-2 logo-text" href="#inicio">
+            <img :src="logo" alt="Logo de Cortadito" class="img-fluid" style="width: 60px;" />
             CORTADITO
         </a>
 

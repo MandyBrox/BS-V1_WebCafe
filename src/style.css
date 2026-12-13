@@ -5,12 +5,19 @@
   --color-terracota: #A63D35;
 }
 
+@font-face {
+  font-family: 'Rubik Dirt';
+  src: url('./assets/fonts/RubikDirt-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
 body {
   background-color: var(--color-crema);
   color: var(--color-cafe);
   margin: 0;
   font-family: Arial, sans-serif;
-  padding-top: 56px;
+  padding-top: 85px;
 }
 
 .text-terracota {
@@ -32,4 +39,10 @@ body {
 
 .bg-terracota {
   background-color: var(--color-terracota);
+}
+
+.logo-text {
+  font-family: 'Rubik Dirt', sans-serif;
+  font-size: 2rem;
+  line-height: 1;
 }
