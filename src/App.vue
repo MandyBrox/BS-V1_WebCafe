@@ -1,5 +1,15 @@
+<script setup>
+import NavBar from './components/NavBar.vue'
+import Carrusel from './components/Carrusel.vue'
+import Carta from './components/Carta.vue'
+import Horario from './components/Horario.vue'
+import PieDePagina from './components/PieDePagina.vue'
+</script>
+
 <template>
-  <div class="container">
-    <h1>Web Café</h1>
-  </div>
+  <NavBar />
+  <Carrusel />
+  <Carta />
+  <Horario />
+  <PieDePagina />
 </template>
