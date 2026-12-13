@@ -8,8 +8,22 @@ import PieDePagina from './components/PieDePagina.vue'
 
 <template>
   <NavBar />
-  <Carrusel />
-  <Carta />
-  <Horario />
-  <PieDePagina />
+
+  <main>
+    <section id="inicio">
+      <Carrusel />
+    </section>
+
+    <section id="carta">
+      <Carta />
+    </section>
+
+    <section id="horarios">
+      <Horario />
+    </section>
+  </main>
+
+  <section id="contacto">
+    <PieDePagina />
+  </section>
 </template>
