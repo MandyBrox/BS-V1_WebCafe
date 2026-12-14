@@ -31,7 +31,7 @@ import logo from '../assets/cafelogo-bw.png'
             <a class="nav-link text-white" href="#carta">Nuestra carta</a>
             </li>
             <li class="nav-item">
-            <a class="nav-link text-white" href="#horarios">Horarios</a>
+            <a class="nav-link text-white" href="#horario">Horario</a>
             </li>
             <li class="nav-item">
             <a class="nav-link text-white" href="#contacto">Contacto</a>

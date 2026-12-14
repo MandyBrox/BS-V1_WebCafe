@@ -14,16 +14,10 @@ import PieDePagina from './components/PieDePagina.vue'
       <Carrusel />
     </section>
 
-    <section id="carta">
-      <Carta />
-    </section>
+    <Carta />
 
-    <section id="horarios">
-      <Horario />
-    </section>
+    <Horario />
   </main>
 
-  <section id="contacto">
-    <PieDePagina />
-  </section>
+  <PieDePagina />
 </template>
